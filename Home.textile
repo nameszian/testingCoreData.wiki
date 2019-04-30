@@ -1,3 +1,0 @@
-eeee:http://foo.com/bar.png"/onerror="alert`0`!
-
-
