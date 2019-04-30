@@ -1,2 +1,3 @@
-Welcome to the testingCoreData wiki!
-!http://foo.com/bar.png"/onerror="alert`0`!
+"eeee":http://foo.com/bar.png"/onerror="alert`0`!
+
+
